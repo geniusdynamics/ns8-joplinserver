@@ -17,7 +17,7 @@ reponame="joplin"
 # renovate: datasource=npm packageName=corepack
 corepack_version=0.36.0
 # renovate: datasource=docker packageName=docker.io/joplin/server
-APP_VERSION=3.4.3
+APP_VERSION=3.7.6
 
 # Create a new empty container image
 container=$(buildah from scratch)

@@ -39,7 +39,7 @@ EOF
 | Image | Version |
 |---|---|
 | `docker.io/postgres` | `16.16` |
-| `docker.io/joplin/server` | `3.4.3` |
+| `docker.io/joplin/server` | `3.7.6` |
 
 ## Network and access
 
